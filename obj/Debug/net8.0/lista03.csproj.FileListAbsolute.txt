@@ -1,0 +1,14 @@
+C:\Users\pedro\OneDrive\Área de Trabalho\lista03\bin\Debug\net8.0\lista03.exe
+C:\Users\pedro\OneDrive\Área de Trabalho\lista03\bin\Debug\net8.0\lista03.deps.json
+C:\Users\pedro\OneDrive\Área de Trabalho\lista03\bin\Debug\net8.0\lista03.runtimeconfig.json
+C:\Users\pedro\OneDrive\Área de Trabalho\lista03\bin\Debug\net8.0\lista03.dll
+C:\Users\pedro\OneDrive\Área de Trabalho\lista03\bin\Debug\net8.0\lista03.pdb
+C:\Users\pedro\OneDrive\Área de Trabalho\lista03\obj\Debug\net8.0\lista03.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pedro\OneDrive\Área de Trabalho\lista03\obj\Debug\net8.0\lista03.AssemblyInfoInputs.cache
+C:\Users\pedro\OneDrive\Área de Trabalho\lista03\obj\Debug\net8.0\lista03.AssemblyInfo.cs
+C:\Users\pedro\OneDrive\Área de Trabalho\lista03\obj\Debug\net8.0\lista03.csproj.CoreCompileInputs.cache
+C:\Users\pedro\OneDrive\Área de Trabalho\lista03\obj\Debug\net8.0\lista03.dll
+C:\Users\pedro\OneDrive\Área de Trabalho\lista03\obj\Debug\net8.0\refint\lista03.dll
+C:\Users\pedro\OneDrive\Área de Trabalho\lista03\obj\Debug\net8.0\lista03.pdb
+C:\Users\pedro\OneDrive\Área de Trabalho\lista03\obj\Debug\net8.0\lista03.genruntimeconfig.cache
+C:\Users\pedro\OneDrive\Área de Trabalho\lista03\obj\Debug\net8.0\ref\lista03.dll
